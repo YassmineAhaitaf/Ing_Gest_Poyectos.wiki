@@ -18,5 +18,5 @@
 ![](https://github.com/YassmineAhaitaf/Ing_Gest_Poyectos/blob/main/diagrama_scrum.jpg)
 
 
-### Glosario
+## Glosario
 [glosario cap1.pdf](https://github.com/YassmineAhaitaf/Ing_Gest_Poyectos/files/11179840/glosario.cap1.pdf)
