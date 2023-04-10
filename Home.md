@@ -9,3 +9,4 @@ Somos el equipo de trabajo de la Universidad de Burgos del Grado de Ingeniería 
 * Nisrine Fariss Lamine @fariss2
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
+
