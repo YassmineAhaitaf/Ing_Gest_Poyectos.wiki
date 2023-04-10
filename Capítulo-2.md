@@ -6,6 +6,7 @@
 
 
 ## Glosario
+[glosario.pdf](https://github.com/YassmineAhaitaf/Ing_Gest_Poyectos/files/11192066/glosario.pdf)
 
 
 ### Resumen
