@@ -16,6 +16,15 @@
 [El ciclo scrum.pdf](https://github.com/YassmineAhaitaf/Ing_Gest_Poyectos/files/11179843/El.ciclo.scrum.pdf)
 
 ## Enlaces o imagenes de interes
+https://www.agilealliance.org/resources/experience-reports/multiple-roles-scrum-master-as-a-team-member/
+https://www.agilealliance.org/glossary/sprint-planning/
+https://www.agilealliance.org/glossary/burndown-chart/
+https://www.agilealliance.org/glossary/milestone-retrospective/
+https://www.agilealliance.org/glossary/definition-of-ready/
+https://www.agilealliance.org/glossary/definition-of-done/
+https://www.agilealliance.org/glossary/burndown-chart/
+https://www.agilealliance.org/glossary/iteration/
+https://www.agilealliance.org/glossary/mvp/
 
 
 
