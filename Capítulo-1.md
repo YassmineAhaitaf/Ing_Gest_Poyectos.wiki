@@ -21,8 +21,13 @@
 ## Glosario
 [glosario cap1.pdf](https://github.com/YassmineAhaitaf/Ing_Gest_Poyectos/files/11179840/glosario.cap1.pdf)
 
+
+
 ##Resumen 
 
 
 
 [soft.pdf](https://github.com/YassmineAhaitaf/Ing_Gest_Poyectos/files/11191981/soft.pdf)
+
+
+## Enlaces o imagenes de interes
