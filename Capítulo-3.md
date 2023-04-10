@@ -6,7 +6,9 @@
 
 ## Glosario
 
-## Resumen 
+## Resumen
+[RESUMEN CAPITULO 3.pdf](https://github.com/YassmineAhaitaf/Ing_Gest_Poyectos/files/11192155/RESUMEN.CAPITULO.3.pdf)
+
 
 ## Enlaces de interes o imagenes
 [IMG3.pdf](https://github.com/YassmineAhaitaf/Ing_Gest_Poyectos/files/11192076/IMG3.pdf)
