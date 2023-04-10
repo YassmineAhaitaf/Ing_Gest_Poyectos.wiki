@@ -22,7 +22,7 @@
 [glosario cap1.pdf](https://github.com/YassmineAhaitaf/Ing_Gest_Poyectos/files/11179840/glosario.cap1.pdf)
 
 
-##Resumen 
+## Resumen 
 
 
 
