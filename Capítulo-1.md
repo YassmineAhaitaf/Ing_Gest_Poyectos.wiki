@@ -1,13 +1,3 @@
-
-
-
-
-
-
-
-
-
-
 ## Esquema
 
 ### Manifiesto Ágil:
